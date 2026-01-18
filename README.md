@@ -41,7 +41,3 @@ $ train_inverse_transform_sampling.py
 The Output will be saved in the following forms:
 * **.pth file:** saved model to reproduce results.
 * **.log file:** saved model's performance, including ACC, SE, SP, MCC, AUC and so on.
-
-# Contact 
-If you have any questions, you can contact me from the email: <gaowj@mail.sdu.edu.cn>.
->>>>>>> 0aef996 (first commit)
