@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-# ATSFormer
 =======
 # ATSFormer
 A Token-Pruning Framework Enables Efficient Representation of the Human Genome for RNA Modification Analysis
